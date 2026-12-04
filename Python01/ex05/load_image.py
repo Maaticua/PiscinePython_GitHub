@@ -3,7 +3,7 @@ import numpy as np
 
 
 def ft_load(path: str, verbose: bool = True) -> np.ndarray:
-    """load img print dimensions and return pixels"""
+    """Load an image, print its dimensions and return RGB pixels."""
     if not isinstance(path, str):
         raise TypeError("Path must be a string.")
     if not path.lower().endswith(('.jpg', '.jpeg')):

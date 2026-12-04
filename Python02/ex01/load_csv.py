@@ -41,7 +41,11 @@ def load(path: str) -> pd.DataFrame:
 
 def main():
     """ main function """
-    print(load("life_expectancy_years.csv"))
+    df = load("life_expectancy_years.csv")
+    if df is None:
+        print("Failed to load the CSV file.")
+    else:
+        print(df)
 
 
 if __name__ == "__main__":
